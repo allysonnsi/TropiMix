@@ -1,10 +1,10 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { ArrowUpRight, Pause, Play } from "lucide-react";
+import ProductFilm from "@/components/Home/ProductFilm";
 import styles from "./animated-hero.module.css";
 
 const products = ["Abacaxi temperado", "Tapioca recheada", "Cuscuz quentinho", "Açaí no capricho"];
@@ -52,9 +52,7 @@ export function Hero() {
           {paused ? "Retomar animação" : "Pausar animação"}
         </button>}
       </div>
-      <div className={styles.brand}>
-        <Image src="/images/logo01.png" alt="TropiMix" width={500} height={500} priority sizes="(max-width: 700px) 220px, 460px" />
-      </div>
+      <ProductFilm />
       <div className={styles.bottom}><span>Seu café. Seu lanche. Seu ritmo.</span><a href="#localizacao">Conheça a loja <ArrowUpRight size={16} aria-hidden="true" /></a></div>
     </section>
   );

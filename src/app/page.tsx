@@ -3,8 +3,6 @@ import Link from "next/link";
 import { Oswald } from "next/font/google";
 import { ArrowUpRight } from "lucide-react";
 import Navbar from "@/components/Navbar/Navbar";
-import CategoriesSection from "@/components/Home/CategoriesSection";
-import ProductFilm from "@/components/Home/ProductFilm";
 import FeaturedProducts from "@/components/Home/FeaturedProducts";
 import HoursLocationSection from "@/components/Home/HoursLocationSection";
 import { buildWhatsAppLinkSimple } from "@/lib/whatsapp/buildMessage";
@@ -18,8 +16,6 @@ export default function HomePage() {
       <Navbar />
       <main id="main-content" tabIndex={-1}>
         <Hero />
-        <CategoriesSection />
-        <ProductFilm />
         <FeaturedProducts />
         <section id="sobre" className={styles.about}>
           <p>O TropiMix</p>
@@ -32,7 +28,6 @@ export default function HomePage() {
         <Link href="/" className={styles.footerBrand}>TROPI MIX<span>São José de Ribamar, MA</span></Link>
         <a href="https://www.instagram.com/tropimix_sjr/" target="_blank" rel="noopener noreferrer">Instagram <ArrowUpRight size={16} aria-hidden="true" /></a>
         <a href="tel:+5598985195882">(98) 98519-5882</a>
-        <Link href="/admin">Área administrativa</Link>
         <small>© {new Date().getFullYear()} TropiMix</small>
       </footer>
     </div>

@@ -40,7 +40,6 @@ export default function Footer() {
       </div>
       <div className="tropi-container footer-bottom">
         <span>© {new Date().getFullYear()} TropiMix</span>
-        <Link href="/admin">Área administrativa</Link>
         <span>Feito com carinho em Ribamar.</span>
       </div>
     </footer>
